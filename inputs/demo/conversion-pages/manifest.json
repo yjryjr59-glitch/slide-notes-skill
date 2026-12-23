@@ -1,0 +1,15 @@
+{
+  "sha256": "03f938373e7e2d85049480efc6bf0fda9f1941c3cc24f9eb9425749d71219143",
+  "pages": [
+    {
+      "label": "1",
+      "sha256": "47911d2c4fef3be2e9e0130760e19dd1d06178664663303a96273e28c2dbf9a1",
+      "rgb": "234e7ba80fe13657ac7f732697430814fa09666d31be90b51ccdb0cf7861f962"
+    },
+    {
+      "label": "2",
+      "sha256": "9716172e2b1970cca6421027abaa447e52bf36754bb1aca8dd6a42b3fddcef7e",
+      "rgb": "4f59585701e45c7b87251ff61c9f173678f4a60dd7e285c7042e05121116ccf2"
+    }
+  ]
+}
