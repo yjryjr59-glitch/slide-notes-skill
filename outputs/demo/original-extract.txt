@@ -1,0 +1,26 @@
+extract_pdf.py | conversion.pdf
+总页数: 2
+渲染图目录: [original media]
+============================================================
+
+===== 第 1 页 =====
+SHOP ANALYTICS    /    SYNTHETIC EXAMPLE
+1  /  2
+Which conversion rate?
+Same week. Count each person once at each stage.
+Visitor conversion
+Buyers / Visitors
+Among all visitors, how many bought?
+Checkout conversion
+Buyers / Checkout starters
+Among people who started checkout, how many bought?
+(渲染图: [original media]/p01-img1.png)
+
+===== 第 2 页 =====
+SHOP ANALYTICS    /    SYNTHETIC EXAMPLE
+2  /  2
+Same buyers, different rates
+One week of activity at a fictional online store
+Compute both conversion rates. Which group does each rate describe?
+Can the difference prove that a redesign worked?
+[提示] 本页含 1 个图片对象，公式/图表可能以图片存在，请 Read 渲染图核对: [original media]/p02-img1.png
