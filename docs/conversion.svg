@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1016" height="310" viewBox="0 0 1016 310" role="img" aria-labelledby="title description" font-family="Helvetica" fill="#142e42">
+  <title id="title">The same 20 buyers give two different conversion rates</title>
+  <desc id="description">The store had 200 visitors, 50 checkout starters and 20 buyers in one week. Visitor conversion was 10 percent. Checkout conversion was 40 percent. The rates have different denominators and do not measure a change over time.</desc>
+  <rect width="1016" height="310" rx="12" fill="#f5f8f8"/>
+  <text x="36" y="49" font-size="29" font-weight="700">Same week, same 20 buyers</text>
+  <text x="978" y="47" text-anchor="end" font-size="16" fill="#466376">Synthetic store data  /  Slide 2</text>
+  <path d="M36 74 H980 M36 234 H980" stroke="#c8d9dc"/>
+  <g font-size="20" font-weight="700">
+    <text x="36" y="130">All visitors</text>
+    <text x="36" y="200">Checkout starters</text>
+  </g>
+  <g font-size="20" fill="#385669" text-anchor="end">
+    <text text-anchor="end" x="352" y="130">20 / 200</text>
+    <text text-anchor="end" x="352" y="200">20 / 50</text>
+  </g>
+  <g fill="#dbe5e9">
+    <rect x="380" y="110" width="500" height="24" rx="3"/>
+    <rect x="380" y="180" width="500" height="24" rx="3"/>
+  </g>
+  <g fill="#00776b">
+    <rect x="380" y="110" width="50" height="24" rx="3"/>
+    <rect x="380" y="180" width="200" height="24" rx="3"/>
+  </g>
+  <g font-size="25" fill="#00655b" font-weight="700" text-anchor="end">
+    <text text-anchor="end" x="977" y="131">10%</text>
+    <text text-anchor="end" x="977" y="201">40%</text>
+  </g>
+  <g font-size="14" fill="#526e7b">
+    <text x="380" y="100">0%</text>
+    <text x="880" y="100" text-anchor="end">100%</text>
+  </g>
+  <text x="36" y="279" font-size="20" fill="#142e42"><tspan font-weight="700">Can we credit a redesign?</tspan>  No. The denominator changed. There is no version comparison.</text>
+</svg>
